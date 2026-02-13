@@ -1,16 +1,26 @@
-# React + Vite
+📝 Manage-your-Todo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Manage-your-Todo is a simple and efficient Todo application built with React that helps users manage their daily tasks easily. It supports adding, editing, deleting, and marking tasks as completed using a clean and user-friendly interface.
+The project uses React Context API for global state management, making the app scalable and avoiding prop drilling. It demonstrates core React concepts like hooks (useState, useContext), component-based architecture, and immutable state updates.
 
-Currently, two official plugins are available:
+🚀 Features
+➕ Add new todos
+✏️ Edit existing todos
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🗑️ Delete todos
+✅ Mark todos as completed / uncompleted
+🌍 Global state management using Context API
+⚡ Fast and responsive UI
+🛠️ Tech Stack
 
-## React Compiler
+React
+JavaScript (ES6+)
+Context API
+HTML & CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🎯 Purpose
+This project is built to practice and demonstrate:
+React state management
+CRUD operations in React
+Clean component structure
+Real-world frontend logic
